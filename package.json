@@ -1,0 +1,71 @@
+{
+  "name": "dsh-comfyui-node-development",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness (DSH) plugin that packages a distilled bilingual guide to ComfyUI custom node development as the comfyui-node-dev skill, ready for any DSH agent to load.",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "comfyui",
+    "custom-nodes",
+    "comfy-node",
+    "documentation",
+    "skill",
+    "text-only-llm"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shouwang37/dsh-comfyui-node-development.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shouwang37/dsh-comfyui-node-development/issues"
+  },
+  "homepage": "https://github.com/shouwang37/dsh-comfyui-node-development#readme",
+  "type": "module",
+  "packageManager": "pnpm@11.21.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "assets",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-skill": "^0.1.0-rc.6"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.0.1",
+    "@deepseek-ai/dsh-skill": "0.1.0-rc.6",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.0"
+  },
+  "license": "MIT"
+}

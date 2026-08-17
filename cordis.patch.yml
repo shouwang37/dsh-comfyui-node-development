@@ -1,0 +1,6 @@
+# dsh-comfyui-node-development bundle patch: mounts the plugin into a profile
+# layer stack. The row id is stable; users may override it from their own
+# profile patch layer.
+- insert:
+    - id: comfyui-node-dev
+      name: 'dsh-comfyui-node-development'
