@@ -1,6 +1,6 @@
 {
   "name": "dsh-comfyui-node-development",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DeepSeek Harness (DSH) plugin that packages a distilled bilingual guide to ComfyUI custom node development as the comfyui-node-dev skill, ready for any DSH agent to load.",
   "keywords": [
     "deepseek",
@@ -44,7 +44,7 @@
     "docs",
     "cordis.patch.yml",
     "README.md",
-    "README.zh.md",
+    "README.ja.md",
     "LICENSE"
   ],
   "scripts": {
