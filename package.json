@@ -50,7 +50,6 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "prepack": "npm run build",
-    "prepare": "pnpm build",
     "smoke": "node scripts/smoke.mjs"
   },
   "dsh": {
